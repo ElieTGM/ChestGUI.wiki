@@ -10,7 +10,7 @@ Make sure you import [GUICallback](https://github.com/ElieTGM/ChestGUI/tree/mast
 
 ### Initating a ChestGUI instance:
 ```java
-new ChestGUI(player, 27, "Player Options | Management", false, new GUICallback() {
+new ChestGUI(player, 27, "Server Management", false, new GUICallback() {
 ```
 In this method:
 * player: Resembles the Bukkit player whom we'll open the GUI to.
