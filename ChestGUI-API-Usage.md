@@ -161,4 +161,4 @@ gui.i.setItem([slotid], ChestCore.getSkullCreator().createSkull("ElieTGM", 1, "&
 Our API has been designed in a way that you can use any sort of schedulers in the method, just please, you are obliged to put the scheduler in the callback() method (not onSecond() as it will run two times).
 
 # Questions?
-If you have any questions regarding the AnvilGUI api, please PM ElieTGM/JosephGP over at Skype or ask in the #development section of the staff chat.
+If you have any questions regarding the ChestGUI api, please PM ElieTGM over at Skype (_elietgm_) or on Discord(_ElieTGM#5287_) since i'm more active there. You can alternately post a message on the plugin's thread on spigot. 
