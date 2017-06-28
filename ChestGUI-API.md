@@ -150,7 +150,7 @@ new ChestGUI(player, 27, "Server Management", false, new GUICallback() {
 ```
 What we did here is after 1 second of opening the GUI, we replaced the normal item located in the callback method with another item after one second. This method can be used if you're loading player files and need time to load, or just don't want to consume a lot of **RAM** by requesting it all at the same time.
 
-##NOTE : Usage of Schedulers inside our api.
+## NOTE : Usage of Schedulers inside our api.
 Our API supports the use of all bukkit schedulers, yet they should and must be added to the first section callback(), and where the CallbackType is at INIT (stall).
 
 # Questions?
