@@ -150,7 +150,14 @@ new ChestGUI(player, 27, "Server Management", false, new GUICallback() {
 ```
 What we did here is after 1 second of opening the GUI, we replaced the normal item located in the callback method with another item after one second. This method can be used if you're loading player files and need time to load, or just don't want to consume a lot of **RAM** by requesting it all at the same time.
 
-## NOTE: Using Schedulers with the API.
+## NOTE 1: Using ChestCore.getSkullCreator()
+You can also easily use our skull creator to create skulls, just initiate this statement when you need to set it in the gui. This will create a skull with skin 'ElieTGM', amount 1, and name "Sexiest Bahima Alive"! You can also use the Arrays here, just put , after the name and Arrays.asList("") it.
+
+```java
+gui.i.setItem([slotid], ChestCore.getSkullCreator().createSkull("ElieTGM", 1, "&3Sexiest Bahima Alive");
+```
+
+## NOTE 2: Using Schedulers with the API.
 Our API has been designed in a way that you can use any sort of schedulers in the method, just please, you are obliged to put the scheduler in the callback() method (not onSecond() as it will run two times).
 
 # Questions?
